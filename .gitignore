@@ -1,0 +1,5 @@
+node_modules/
+.env
+
+# Postman local workspace files
+.postman/

@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:5000/api/attendance/check-out
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"userId\": \"6b1158b799743ef0b54f2ab8\"\r
+
+    }"
+order: 2000
